@@ -31,7 +31,7 @@ static KEYWORDS: phf::Map<
     "končno" => "finally",
     "globalno" => "global",
     "je" => "is",
-    "Nič" => "None",
+    "Nedoločeno" => "None",
     "nelokalen" => "nonlocal",
     "ne" => "not",
     "brez" => "pass",
